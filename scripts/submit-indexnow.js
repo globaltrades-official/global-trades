@@ -1,6 +1,6 @@
 // Script to submit URLs to IndexNow (Bing, DuckDuckGo, Yahoo, Yandex, Seznam, Naver)
 const KEY = 'e82b7194c65345d2925b68233d4e6819';
-const HOST = 'globaltrades-calicut.vercel.app';
+const HOST = 'globaltrades.store';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 
 const URLS = [

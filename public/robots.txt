@@ -30,4 +30,4 @@ User-agent: YandexBot
 Allow: /
 Disallow: /admin
 
-Sitemap: https://globaltrades-calicut.vercel.app/sitemap.xml
+Sitemap: https://globaltrades.store/sitemap.xml
