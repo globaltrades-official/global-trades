@@ -7,6 +7,9 @@
   RewriteCond %{HTTP_HOST} ^www\.globaltrades\.store$ [NC]
   RewriteRule ^(.*)$ https://globaltrades.store/$1 [L,R=301]
 
+  # Route React SPA pages (prevent directory index 403 on folders like /products)
+  RewriteRule ^products/?$ /index.html [L]
+
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
